@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Dimitar! 👋</h1>
+<h1 align="center">Hey, Dimitar here!</h1>
 <h3 align="center">Building the bridge between the Web and the Quantum Realm.</h3>
 
 <p align="center">
@@ -42,5 +42,5 @@ I am currently balancing my time between stabilizing my web foundation and divin
 ---
 
 ### 📬 How to reach me
-* **Email:** [Your Email Here]
-* **LinkedIn:** [Your Profile Link]
+* **Email:** dimitar.ivanov.business@gmail.com
+* **LinkedIn:** https://www.linkedin.com/in/dimitar-ivanov-82b312229/
