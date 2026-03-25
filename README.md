@@ -1,5 +1,5 @@
 <h1 align="center">Hey, Dimitar here!</h1>
-<h3 align="center">Building the bridge between the Web and the Quantum Realm.</h3>
+<h3 align="center">Currently exploring the intersection of Quantum Computing and Machine Learning, with a focus on deploying research-driven insights through Full-Stack applications</h3>
 
 <p align="center">
   A motivated Computer Science student passionate about full-stack development, AI architectures, and the future of Quantum computing.
